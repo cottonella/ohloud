@@ -163,12 +163,12 @@ export default defineNuxtConfig({
         },
       ],
     },
-    workbox: {
+    maximumFileSizeToCacheInBytes: 5_000_000,
+    generateSW: {
       // Explicit globs — precache everything the offline app needs, and sidestep the
       // Nuxt-4 `**/_payload.json` "no match" warning from the SSR-oriented defaults.
       globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest,woff,woff2}'],
       navigateFallback: '/',
-      maximumFileSizeToCacheInBytes: 5_000_000,
       cleanupOutdatedCaches: true,
       clientsClaim: true,
       skipWaiting: true,
