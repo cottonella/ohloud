@@ -38,7 +38,7 @@
     "@tauri-apps/cli": "^2",
     "@types/canvas-confetti": "^1.9.0",
     "@types/node": "^26.6.6",
-    "@vite-pwa/nuxt": "^1.1.1",
+    "@vite-pwa/nuxt": "^2.0.5",
     "canvas-confetti": "^1.9.4",
     "daisyui": "5.8.3",
     "eslint": "10.15.0",
